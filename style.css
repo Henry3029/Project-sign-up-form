@@ -1,0 +1,77 @@
+* {
+	box-sizing: border-box; 
+	}
+	
+	body {
+		font-family: sans-serif;
+		margin: 0;
+		background-color: #f5f5f5;
+		}
+		
+	.container {
+		display: flex; 
+		flex-direction: column; 
+		}
+	.logo-section {
+		position: relative;
+		height: 40vh;
+		background: url("images/side-bar.jpg");
+		background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top center; /* focus on her face (try right center if her face is on the right side) */
+		}
+		
+	.logo-section img {
+		width: 100px;
+		}
+		
+    .form-section {
+    	background-color: white;
+    padding: 2rem
+    border-redius: 10px
+    	}
+    
+    .input-group {
+    	margin-bottom: 1rem
+    	}
+    
+    .label {
+    	display: block; 
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem
+    	}
+    
+    input {
+    	width: 100%
+    padding: 0.7rem;
+    border: 1px solid #ccc; 
+    border-redius: 5px; 
+    	}
+    
+    button {
+  background-color: #596D48;
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  font-size: 1rem;
+}
+		
+	@media (min-width: 768px) {
+			.container {
+				flex-direction: row; 
+				height: 100vh
+				}
+				
+			.logo-section {
+				flex: 1;
+				}
+				
+			.form-section {
+				flex: 1.5;
+				display: flex; 
+				flex-direction: column; 
+				justify-content: center; 
+				}
+			}
