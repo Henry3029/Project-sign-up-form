@@ -18,7 +18,7 @@
 			<div class="form-section">
 				<h2>building my first sign up form all by myself! is been a great journey!.</h2>
 				<p>sign up now,  to get started!</p>
-        	<form>
+        	<form id="signup-form">
         	<div class="input-group">
         <label for="first">First Name:</label>
         <input id="first" type="text">
@@ -28,26 +28,28 @@
         <input  id="last" type="text">
         	</div>
         <div class="input-group">
-        	<label for="email">Email:</label>
-        	<input id="email" type="email">
+        	<label for="email">Email: <span style="color: red">*</span></label>
+        	<input id="email" type="email" required>
         	</div>
         <div class="input-group">
         	<label for="phone">Phone Number:</label>
         <input id="phone" type="tel">
         	</div>
         <div class="input-group">
-        	<label for="password">Password:</label>
-        <input id="password" type="password">
+        	<label for="password">Password: <span style="color: red">*</span></label>
+        <input id="password" type="password" required minlength="8">
         	</div>
         <div class="input-group">
-        	<label for="confirm">Confirm Password:</label>
-        <input id="confirm" type="password">
+        	<label for="confirm">Confirm Password: <span style="color: red">*</span></label>
+        <input id="confirm" type="password" required minlength="8">
         	</div>
         
         <button type="submit">Create Account</button>
+        <span id="error" style="color: red; "></span>
         </form>
         <p>Already have an Account? <a href="#">Log in</a></p>
         </div>
 	  </div>
+	<script src="script.js"></script>
 	</body>
 </html>		

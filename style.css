@@ -3,7 +3,7 @@
 	}
 	
 	body {
-		font-family: sans-serif;
+		font-family: "Roboto", sans-serif;
 		margin: 0;
 		background-color: #f5f5f5;
 		}
@@ -48,8 +48,21 @@
     border-redius: 5px; 
     	}
     
+    input:invalid: {
+    	border-color: red; 
+    	}
+    
+    input:valid: {
+    	border-color: green;
+    	}
+    
+    input:focus {
+    	outline: none; 
+       box-shadow: 0 0 3px #93c5fd; 
+    	}
+    
     button {
-  background-color: #596D48;
+  background-color: blue; 
   color: white;
   padding: 1rem;
   border: none;
