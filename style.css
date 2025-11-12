@@ -21,6 +21,22 @@
   background-position: top center; /* focus on her face (try right center if her face is on the right side) */
 		}
 		
+		.image-credit {
+  position: absolute;
+  bottom: 5px;
+  left: 10px;
+  font-size: 0.75rem;
+  color: yellow;
+  opacity: 0.7;
+  text-shadow: 1px 1px 3px 
+rgba(0, 0, 0, 0.8);
+}
+
+.image-credit a {
+  color: yellow;
+  text-decoration: underline;
+}
+		
 	.logo-section img {
 		width: 100px;
 		}
